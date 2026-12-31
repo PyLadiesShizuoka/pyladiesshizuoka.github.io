@@ -3,13 +3,13 @@ layout: post
 title: "第三回イベントを公開しました！"
 date: 2026-10-12
 ---
-connpassにて、3回目のイベントとなる「[PyLadies Shizuoka Meetup #3 スタッフ作業日](https://pyladies-shizuoka.connpass.com/event/408134/)」を公開しました。
+connpassにて、3回目のイベントとなる「[PyLadies Shizuoka Meetup #3 〜コミュニティの裏側をのぞいてみよう！〜](https://pyladies-shizuoka.connpass.com/event/408134/)」を公開しました。
 
 ![event1114](/images/blog/event1114.png)
 <p style="text-align: center; font-size: 0.85em;">※画像をクリックすると拡大表示できます。</p>
 <br>
 
-今回は、PyLadies Shizuokaのコミュニティ運営をちょっと覗いてみる「スタッフ作業日」をオンラインで開催します！
+今回は、PyLadies Shizuokaのコミュニティ運営をちょっと覗いてみる「コミュニティの裏側をのぞいてみよう！」をオンラインで開催します！
 
 - 「コミュニティ運営って何をしているの？」
 - 「イベントを作るところを見てみたい」
@@ -32,7 +32,7 @@ connpassにて、3回目のイベントとなる「[PyLadies Shizuoka Meetup #3 
 
 ## イベント詳細
 
-- **イベント名：** PyLadies Shizuoka Meetup #3 スタッフ作業日
+- **イベント名：** PyLadies Shizuoka Meetup #3 〜コミュニティの裏側をのぞいてみよう！〜
 - **日時：** 2026年11月14日（土）13:30〜15:30（予定）
 - **開催方法：** オンライン（Zoom）
 - **参加費：** 無料
@@ -43,7 +43,7 @@ connpassにて、3回目のイベントとなる「[PyLadies Shizuoka Meetup #3 
 ※Zoomの参加URLは、開催前にconnpassのメッセージで参加者の皆さまへお送りします。
 
 ---
-## スタッフ作業日って何をするの？
+## コミュニティの裏側をのぞいてみよう！って何をするの？
 
 PyLadies Shizuokaの運営で普段行っている作業を、実際に見たり、少し体験したりするイベントです。
 例えば、こんなことを予定しています。
